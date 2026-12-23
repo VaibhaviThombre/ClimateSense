@@ -1,6 +1,6 @@
 # Rainfall Prediction using LSTM for Climate Data Analysis
 
-An end-to-end deep learning project for climate rainfall forecasting, designed as a GitHub-ready internship portfolio project for labs such as IIT Gandhinagar Water & Climate Lab.
+An end-to-end deep learning project for climate rainfall forecasting, designed as a GitHub-ready project for labs such as Water & Climate Lab.
 
 ## Project Overview
 
