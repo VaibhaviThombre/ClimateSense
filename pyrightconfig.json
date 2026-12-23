@@ -1,0 +1,19 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "include": [
+    "src",
+    "dashboard",
+    "main.py"
+  ],
+  "extraPaths": [
+    ".",
+    ".venv/Lib/site-packages",
+    "C:/Users/vaibh/AppData/Roaming/Python/Python312/site-packages",
+    "C:/Program Files/Python312/Lib/site-packages"
+  ],
+  "reportMissingImports": "warning",
+  "reportMissingModuleSource": "warning",
+  "reportIncompatibleMethodOverride": "none",
+  "reportOverlappingOverload": "none"
+}
